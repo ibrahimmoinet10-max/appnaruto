@@ -614,3 +614,10 @@ def main():
 
 if __name__ == "__main__":
     main()
+    selected = option_menu(
+    menu_title="Navigation",
+    options=["Accueil", "Profil", "Contact"],
+    icons=["house", "person", "envelope"],
+    menu_icon="cast",
+    default_index=0
+)
